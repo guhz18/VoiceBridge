@@ -1,21 +1,42 @@
-MIT License
+声桥 Voice Bridge 非商业使用许可协议 1.0
 
 Copyright (c) 2026 guhz18
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+一、适用范围
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+本协议适用于作者 guhz18 依据本协议发布的声桥原创源代码、编译程序及配套文档（以下合称“本软件”）。
+第三方代码、字体及其他第三方材料适用其各自的许可条款，详见 desktop/NOTICE.txt 或发布包中的 NOTICE.txt。
+本协议不改变此前已按其他许可证授予的权利，包括 v1.0.0 发布时授予的 MIT 许可。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+二、非商业授权
+
+在遵守本协议的前提下，作者授予你免费、非独占的许可，允许你为非商业目的使用、复制、研究、
+修改和分发本软件及其修改版。非商业用途包括个人日常输入、非营利教学和非商业研究等。
+你通过本软件输入或传输的文字不受本协议约束。
+
+分发本软件或其修改版时，请保留原有版权声明、本协议全文和适用的第三方许可声明。
+分发修改版时，还须清楚标明所作修改，不得将修改版冒充为作者的官方版本。
+不得向他人授予超出本协议范围的本软件权利。
+
+三、商业化须经作者许可
+
+未经作者事先书面许可，不得将本软件的全部或部分、修改版或基于本软件的衍生作品用于商业化。
+商业化指以获取商业利益或经济回报为目的利用本软件，包括但不限于以下行为。
+
+1. 销售、出租本软件，收取下载费、授权费、订阅费或其他使用费用。
+2. 将本软件集成、预装或捆绑到商业产品、设备或服务中，或换名、贴牌后进行商业推广或销售。
+3. 基于本软件提供收费托管、接口、定制开发、部署或技术支持等服务。
+4. 利用本软件通过广告、付费增值功能或其他方式直接或间接变现。
+
+如需商业授权，请通过项目 README 中的合作方式联系作者，说明使用场景和授权范围。
+微信或电子邮件等可留存的书面回复中，作者明确同意的商业用途以该回复或双方另行签订的协议为准。
+打赏、付款备注、添加好友或提出申请本身均不构成授权。作者未明确同意的，不得视为已获授权。
+
+四、权利保留与免责声明
+
+未明确授予的权利由相应权利人保留。本协议不限制适用法律规定的、不需要权利人许可的行为。
+违反本协议时，本协议授予的许可自动终止，违反者应停止依赖本协议使用和分发本软件。
+本软件按现状提供。在适用法律允许的范围内，作者不提供明示或默示担保，
+也不对因使用或无法使用本软件而产生的损失承担责任。
+
+项目主页 https://github.com/guhz18/VoiceBridge

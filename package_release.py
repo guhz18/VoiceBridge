@@ -24,7 +24,7 @@ with tarfile.open(dist / linux, "w:gz") as tar:
 
 source = "TypeMobileWiFi-source.zip"
 with zipfile.ZipFile(dist / source, "w", zipfile.ZIP_DEFLATED) as z:
-    files = [root / x for x in ["README.md", "使用说明.md", "build.ps1", "package_release.py", ".gitignore", ".gitattributes", "LICENSE", "docs/pair.png", "docs/connected.png", "docs/copied.png"]]
+    files = [root / x for x in ["README.md", "使用说明.md", "build.ps1", "package_release.py", ".gitignore", ".gitattributes", "LICENSE", "docs/pair.png", "docs/connected.png", "docs/copied.png", "docs/wechat-pay.png"]]
     for directory in ["desktop", "android", "tests"]:
         for path in sorted((root / directory).rglob("*")):
             if not path.is_file() or path.name.startswith("声桥-发送历史"):
